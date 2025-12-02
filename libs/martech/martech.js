@@ -170,8 +170,8 @@ const loadMartechFiles = async (config) => {
         : 'https://assets.adobedtm.com'
     ) + (
       config.env.name === 'prod'
-        ? '/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js'
-        : '/d4d114c60e50/a0e989131fd5/launch-2c94beadc94f-development.min.js'
+        ? '/f4f129aad11d/915cb137e42a/launch-184d20637aa8.min.js'
+        : '/f4f129aad11d/915cb137e42a/launch-184d20637aa8-development.min.js'
     );
     loadLink(launchUrl, { as: 'script', rel: 'preload' });
 
